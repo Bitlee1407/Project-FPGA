@@ -1,0 +1,4 @@
+QUARTUS_VERSION = "25.1"
+DATE = "16:44:00  December 14, 2026"
+
+PROJECT_REVISION = "Combination_Lock"
